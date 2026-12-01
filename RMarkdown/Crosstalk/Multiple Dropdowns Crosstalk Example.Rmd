@@ -10,7 +10,7 @@ output:
 
 # Set defaults for R Markdown chunks
 knitr::opts_chunk$set(echo = FALSE)
- 
+
 # Load packages
 library(crosstalk)
 library(dplyr)
