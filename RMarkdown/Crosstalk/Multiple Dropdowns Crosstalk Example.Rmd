@@ -35,7 +35,7 @@ $(document).ready(function () {
 ```
 
 
-```{r example data 1, include = FALSE}
+```{r example-data-1, include = FALSE}
 # Create fake blood pressure readings for 5 patients: A, B, C, D, E
 # These patients have been treated using 2 different medications: treatment 1 and treatment 2
 # Their blood pressure has been recorded at 5 time points, with time 0 being when they took the medication
@@ -56,7 +56,7 @@ BP_Readings_treatment_2 <- data.frame(
 ) |>
   mutate(Treatment = "Heart Medication 2")
 
-# Combining together to get list of all patients blood pressure readings over time for each treatment
+# Combining together to get a list of all patients' blood pressure readings over time for each treatment
 All_BP_readings <- bind_rows(BP_Readings_treatment_1, BP_Readings_treatment_2)
 
 
@@ -74,7 +74,7 @@ All_BP_readings |>
   datatable()
 ```
 
-```{r example data 2, include = FALSE}
+```{r example-data-2, include = FALSE}
 # We now create fake characteristics about each person
 
 Person_Characteristics <- data.frame(
@@ -122,7 +122,7 @@ datatable(Person_Characteristics)
 ```
 
 
-```{r lookup of people, include = FALSE}
+```{r lookup-of-people, include = FALSE}
 # We now need to create a lookup of all the possible options for our two filters
 # We must also include our unique identifier column in this lookup as that is what
 # the crosstalk filters will be searching for in the data we are filtering
@@ -142,7 +142,7 @@ Person_And_Treatment_Lookup |>
 
 ```{r, include = FALSE}
 # We now create our SharedData objects
-# These are the same as our created dataframes however, they are now dynamic and
+# These are the same as our created dataframes; however, they are now dynamic and
 # can be affected by our crosstalk filters
 
 # Within the creation of these SharedData objects
@@ -166,7 +166,7 @@ Person_Characteristics_Shared <- SharedData$new(Person_Characteristics, key = ~I
 Row {.sidebar}
 ------------------------------------
 
-```{r filter buttons}
+```{r filter-buttons}
 # We now create our filters
 # They take their options from their respective columns in the lookup of all options (Person_And_Treatment_Lookup)
 
@@ -183,7 +183,7 @@ Row
 
 <div style="text-align: center;">Blood Pressure For Patient <span id ="bp_title"></span></div>
 
-```{r BP graph}
+```{r BP-graph}
 # Our Unique Identifier Column (Thing We Wish To Choose From) is the Identifier_Column Column
 All_BP_readings_Shared |>
   plot_ly(
@@ -225,7 +225,7 @@ Row
 
 <div style="text-align: center;">Characteristics For Patient <span id ="characteristics_title"></span></div>
 
-```{r characteristics graph}
+```{r characteristics-graph}
 Person_Characteristics_Shared |>
   plot_ly(
     x = ~Age,
