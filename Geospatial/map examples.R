@@ -106,8 +106,9 @@ hscp_dz_simd_shp <- hscp_dz_shp |>
 # https://rstudio.github.io/leaflet/colors.html
 # Define colours for each decile by creating a palette
 
-# Using the PHS palette 'Categories Large' as this supports at least 10
-decile_colours <- phs_palettes[["categories-large"]]
+# Using the RdYlBu colour palette from color brewer as this is a 
+# colourblind safe diverging palette supporting 10 levels
+decile_colours <- RColorBrewer::brewer.pal(10, "RdYlBu")
 
 # Maps colours defined in decile_colours to the simd_deciles ####
 # As we want our deciles to be in a certain order, and they are not
