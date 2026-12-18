@@ -33,3 +33,6 @@ data/
 
 # HTML files
 *.[hH][tT][mM][lL]
+
+/.quarto/
+**/*.quarto_ipynb
