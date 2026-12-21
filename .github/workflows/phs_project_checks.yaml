@@ -8,7 +8,7 @@ on:
 
 jobs:
   checks:
-    uses: Public-Health-Scotland/actions/.github/workflows/phs_project_checks.yaml@v3.3.0
+    uses: Public-Health-Scotland/actions/.github/workflows/phs_project_checks.yaml@v3.4.0
     with:
       style: air
       lint_changed_files_only: true
